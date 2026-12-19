@@ -1,16 +1,15 @@
-## Hi there 👋
+# sin｜個人投資家
 
-<!--
-**sin-edge/sin-edge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+欲しかった株の分析ツールをAIで作ってみた。
+指数だけでは見えない、今日の商いの偏りを発信しています。
 
-Here are some ideas to get you started:
+## 作ったもの：SIN Market Analyzer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+日本株の売買代金上位100銘柄のCSVを読み込み、どの業種・銘柄に商いが偏ったかを見るための自作ツールです。業種別に集計し、上位1社・3社への集中度を確認します。更新時刻が確認できないデータは、同時刻の比較に使いません。
+
+**たとえば、同じ業種の6銘柄で売買代金が100億円。そのうち72億円が1社。**
+業種全体が活況に見えても、内訳を見れば商いは一社に偏っています。※架空データによる説明例です。売買代金だけで買い越しや資金流入は判断しません。
+
+このページは作品紹介です。ツール本体・ソースコード・デモは公開していません。
+
+[X｜日本株の相場発信](https://x.com/sin_edge) · [note｜記事一覧](https://note.com/cool_mango9113)
